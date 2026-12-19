@@ -135,3 +135,5 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1; }
   html { scroll-behavior: auto; }
   .idea-card { transition: none; }
 }
+
+.site-footer p:last-child { overflow-wrap: anywhere; }
