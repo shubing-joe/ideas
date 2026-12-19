@@ -5,10 +5,11 @@
   --muted: oklch(0.49 0.014 65);
   --border: oklch(0.865 0.012 80);
   --accent: oklch(0.61 0.165 38);
+  --accent-text: oklch(0.49 0.14 38);
   --accent-ink: oklch(0.16 0.01 42);
   --soft-accent: oklch(0.93 0.045 75);
-  --font-sans: Inter, "PingFang SC", system-ui, sans-serif;
-  --font-display: Newsreader, "Songti SC", Georgia, serif;
+  --font-sans: "Atkinson Hyperlegible Next", "PingFang SC", system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", "Songti SC", Georgia, serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --space-1: 4px;
   --space-2: 8px;
@@ -40,12 +41,12 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .wordmark { display: inline-flex; align-items: center; gap: var(--space-2); font-size: 12px; font-weight: 800; letter-spacing: 0.08em; }
 .wordmark-mark { display: grid; width: 28px; height: 28px; place-items: center; background: var(--accent); color: var(--accent-ink); border: 2px solid var(--ink); border-radius: 50%; font-family: var(--font-display); font-size: 20px; font-weight: 700; line-height: 1; }
 .download-link { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-3); border-bottom: 2px solid var(--ink); font-size: 14px; font-weight: 700; }
-.download-link:hover { color: var(--accent); }
+.download-link:hover { color: var(--accent-text); }
 main { overflow: hidden; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.65fr); gap: var(--space-12); max-width: 1200px; margin: 0 auto; padding: var(--space-16) 24px var(--space-12); }
 .hero-copy { min-width: 0; }
-.eyebrow { margin: 0 0 var(--space-4); color: var(--accent); font-size: 13px; font-weight: 800; letter-spacing: 0.05em; }
+.eyebrow { margin: 0 0 var(--space-4); color: var(--accent-text); font-size: 13px; font-weight: 800; letter-spacing: 0.05em; }
 h1, h2, p { margin-top: 0; }
 h1, h2 { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.03em; }
 h1 { max-width: 780px; margin-bottom: var(--space-6); font-size: clamp(44px, 6vw, 84px); line-height: 0.98; }
@@ -61,7 +62,7 @@ h1 { max-width: 780px; margin-bottom: var(--space-6); font-size: clamp(44px, 6vw
 .snapshot-list div { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: var(--space-3); padding-top: var(--space-3); border-top: 1px solid var(--border); }
 .snapshot-list dt { color: var(--muted); font-size: 13px; }
 .snapshot-list dd { min-width: 0; margin: 0; font-size: 13px; font-weight: 700; text-align: right; }
-.hash-value { overflow-wrap: anywhere; font-family: var(--font-mono); font-size: 11px !important; font-weight: 500 !important; }
+.hash-value { overflow-wrap: anywhere; font-family: var(--font-mono); font-size: 12px !important; font-weight: 500 !important; }
 
 .catalog { max-width: 1200px; margin: 0 auto; padding: var(--space-6) 24px var(--space-16); }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: var(--space-6); margin-bottom: var(--space-6); }
@@ -96,7 +97,7 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1; }
 .detail-list div { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: var(--space-3); padding-top: var(--space-2); border-top: 1px solid var(--border); }
 .detail-list dt { color: var(--muted); font-size: 13px; }
 .detail-list dd { min-width: 0; margin: 0; font-size: 13px; font-weight: 700; text-align: right; overflow-wrap: anywhere; }
-.detail-list .detail-id { font-family: var(--font-mono); font-size: 11px; font-weight: 500; }
+.detail-list .detail-id { font-family: var(--font-mono); font-size: 12px; font-weight: 500; }
 .empty-state, .error-state { margin-top: var(--space-8); padding: var(--space-8); border: 2px dashed var(--ink); text-align: center; }
 .empty-state p, .error-state p { margin-bottom: var(--space-4); font-size: 18px; font-weight: 700; }
 .empty-state button { padding: var(--space-3) var(--space-4); border: 2px solid var(--ink); background: var(--accent); color: var(--accent-ink); font-weight: 800; box-shadow: 3px 3px 0 var(--ink); }
