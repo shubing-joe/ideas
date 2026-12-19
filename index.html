@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; style-src 'self'; script-src 'self'; connect-src 'self'; img-src 'self' data:; font-src 'none'; object-src 'none';">
+  <meta name="description" content="408 条估算达到 100 倍的只读候选目录">
+  <title>408 候选目录 | ideas.shubing.si</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="候选目录首页">
+      <span class="wordmark-mark">I</span>
+      <span>IDEAS / PUBLIC CATALOG</span>
+    </a>
+    <a class="download-link" href="ideas.json" download>下载静态 JSON <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">2026-12-14 批次 · 公开只读目录</p>
+        <h1 id="page-title">408 条估算 ≥100× 的候选，全部仍是 UNVERIFIED</h1>
+        <p class="hero-lede">这是候选筛选目录。傻瓜指数和单兵指数都是候选估算，不是报价、实测、收入或已验证结论。</p>
+        <div class="hero-tags" aria-label="目录属性">
+          <span>408 条记录</span>
+          <span>本地静态数据</span>
+          <span>无追踪器</span>
+        </div>
+      </div>
+      <aside class="snapshot-card" aria-label="快照信息">
+        <div class="snapshot-label">快照状态</div>
+        <div class="snapshot-status"><span class="status-dot"></span>全部 UNVERIFIED</div>
+        <dl class="snapshot-list">
+          <div><dt>发布</dt><dd>2026-12-19</dd></div>
+          <div><dt>筛选</dt><dd>estimated ratio ≥ 100×</dd></div>
+          <div><dt>源快照</dt><dd class="hash-value">363105d4db99aa82c1d668130b5ea40687958bac9ae7e50fa248e32ce4d2201b</dd></div>
+          <div><dt>目录 JSON</dt><dd class="hash-value">c0498d55c2192472776e0c09948b27785f8b5c63c8f7f4d45f62bf1634b15dd1</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">全部候选</p>
+          <h2 id="catalog-title">按单兵指数浏览</h2>
+        </div>
+        <p id="result-count" class="result-count" aria-live="polite">正在载入目录…</p>
+      </div>
+
+      <div class="controls" role="search">
+        <label class="search-control">
+          <span class="sr-only">搜索标题或候选 ID</span>
+          <input id="search" type="search" autocomplete="off" placeholder="搜索标题或候选 ID" aria-label="搜索标题或候选 ID">
+          <span class="search-key" aria-hidden="true">⌕</span>
+        </label>
+        <label class="select-control">
+          <span>排序</span>
+          <select id="sort-select" aria-label="排序方式">
+            <option value="score-desc">单兵指数 ↓</option>
+            <option value="ratio-desc">傻瓜指数 ↓</option>
+          </select>
+        </label>
+        <label class="select-control">
+          <span>优先级</span>
+          <select id="priority-select" aria-label="按优先级过滤">
+            <option value="all">全部优先级</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="catalog-grid" class="catalog-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <p>没有匹配的候选。</p>
+        <button id="clear-search" type="button">清除筛选</button>
+      </div>
+      <div id="error-state" class="error-state" hidden>
+        <p>目录暂时无法读取，请重新加载页面。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>2026-12-14 批次 · 候选筛选，不是验证结果</p>
+    <p>数据快照：363105d4db99aa82c1d668130b5ea40687958bac9ae7e50fa248e32ce4d2201b</p>
+  </footer>
+</body>
+</html>
